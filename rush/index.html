@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>กินไรดี</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@500&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="#home">หน้าแรก</a>
+    <a href="#random">สุ่มเมนู</a>
+    <a href="#menu">รายการอาหาร</a>
+    <a href="#tips">เคล็ดลับ</a>
+  </nav>
+
+  <header id="home">
+    <img src="bowl.svg" alt="ชามก๋วยเตี๋ยวและตะเกียบ">
+    <h1>กินไรดี</h1>
+    <p>ไกด์ของกินสำหรับชาว Piscine ที่คิดไม่ออกตอนพักเที่ยง</p>
+  </header>
+
+  <main>
+    <section id="random">
+      <h2>ให้เว็บเลือกให้</h2>
+      <button id="random-btn">สุ่มเมนู</button>
+      <p id="result" aria-live="polite">กดปุ่มเพื่อสุ่มจากรายการด้านล่าง</p>
+    </section>
+
+    <section id="menu">
+      <h2>รายการอาหาร</h2>
+      <label for="filter">ประเภท</label>
+      <select id="filter">
+        <option value="all">ทั้งหมด</option>
+        <option value="rice">ข้าว</option>
+        <option value="noodle">เส้น</option>
+        <option value="snack">ของว่าง</option>
+      </select>
+      <p>ราคาเป็นค่าประมาณ</p>
+      <ul>
+        <li data-type="rice"><span>ข้าวกะเพราไข่ดาว</span><b>60 ฿</b></li>
+        <li data-type="rice"><span>ข้าวมันไก่</span><b>50 ฿</b></li>
+        <li data-type="noodle"><span>ก๋วยเตี๋ยวเรือ</span><b>50 ฿</b></li>
+        <li data-type="noodle"><span>ผัดไทย</span><b>60 ฿</b></li>
+        <li data-type="snack"><span>หมูปิ้งข้าวเหนียว</span><b>40 ฿</b></li>
+        <li data-type="snack"><span>โรตีกล้วย</span><b>35 ฿</b></li>
+      </ul>
+    </section>
+
+    <section id="tips">
+      <h2>เคล็ดลับพักเที่ยง</h2>
+      <p>ออกก่อนหรือหลังเที่ยงเล็กน้อยจะรอคิวสั้นกว่า พกเงินสดย่อยและกระบอกน้ำไปด้วย และชวนเพื่อนร่วมทีมไปกินเพื่อคุยงาน</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
